@@ -7,6 +7,13 @@ Each row is one website and the number of trackers they counted on it. Run `pyth
 
 Our favourite tracker this semester is: nobody has picked one yet.
 
+## how to add your file
+
+1. create a branch, 
+2. add a file named after your GitHub username in sites/
+3. use the columns: `site`, `trackers` and `date`
+4. then open a pull request.
+
 ## Rules for this repository
 
 - Never commit to `main` directly. Work on a branch and open a pull request.
